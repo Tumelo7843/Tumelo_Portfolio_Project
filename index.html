@@ -97,19 +97,19 @@
             <div class="testimonials-grid">
               <div class="testimonial">
                 <img src="./assets/testimonial1.jpg" alt="Client 1" class="testimonial-img" />
-                <h4 class="testimonial-name">Jane Doe</h4>
+                <h4 class="testimonial-name">KABEL0</h4>
                 <p class="testimonial-title">CEO, TechCorp</p>
                 <p class="testimonial-text">"Tumelo delivered exceptional front-end development work on our project. Highly professional and communicative."</p>
               </div>
               <div class="testimonial">
                 <img src="./assets/testimonial2.jpg" alt="Client 2" class="testimonial-img" />
-                <h4 class="testimonial-name">John Smith</h4>
+                <h4 class="testimonial-name">TLOTLO</h4>
                 <p class="testimonial-title">Product Manager, InnovateX</p>
                 <p class="testimonial-text">"A talented developer who understands user experience and delivers quality results on time."</p>
               </div>
               <div class="testimonial">
                 <img src="./assets/testimonial3.jpg" alt="Client 3" class="testimonial-img" />
-                <h4 class="testimonial-name">Emily Johnson</h4>
+                <h4 class="testimonial-name">TKAGISHO</h4>
                 <p class="testimonial-title">Freelance Partner</p>
                 <p class="testimonial-text">"Professional, reliable, and creative. Tumelo transformed our website seamlessly."</p>
               </div>
@@ -165,12 +165,15 @@
           <header><h2 class="article-title">Contact</h2></header>
           <section class="contact-form">
             <h3 class="form-title">Contact Form</h3>
-            <form action="#" class="form" data-form>
+            <form action="https://formsubmit.co/ajax/bokotemargin@gmail.com" method="POST" class="form" data-form>
               <div class="input-wrapper">
                 <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input />
                 <input type="email" name="email" class="form-input" placeholder="Email Address" required data-form-input />
               </div>
               <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+              <!-- Optional hidden fields for FormSubmit customization -->
+              <input type="hidden" name="_subject" value="New contact message from portfolio" />
+              <input type="hidden" name="_captcha" value="false" />
               <button class="form-btn" type="submit" disabled data-form-btn>Send Message</button>
               <p class="form-feedback" aria-live="polite"></p>
             </form>
